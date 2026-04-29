@@ -1,0 +1,2 @@
+# DistriSync
+Proyecto de peluqueria
